@@ -1,0 +1,1 @@
+Mobile app similar to the functionality of Supercut's online reservation system. Goal of this project is to learn the Android OS life-cycle, create and deploy custom web services and third party API's, and object oriented programming.
